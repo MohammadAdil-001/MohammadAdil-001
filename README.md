@@ -62,8 +62,7 @@ Graduation Year: 2026
 ### 🌐 Connect With Me
 
 - 📧 Email: mohammadadil91400@gmail.com
-- 🐙 GitHub: Add your GitHub profile URL
-
+- 🐙 GitHub: https://github.com/MohammadAdil-001
 ### 📊 My Interests
 
 Data Analytics | Data Science | Business Intelligence | Python | SQL | Machine Learning
